@@ -11,11 +11,8 @@ This template is designed to maintain consistency across all documentation entri
 ### 🙋 Attendance
 - [List of team members present]
 
-### 🌟 Meeting Highlights
-- [Key points discussed, decisions made, and topics covered]
-
-### ✅ Achievements
-- [List of achievements and milestones reached since the last entry]
+### ✅ Highlights & Achievements
+- Key points discussed, decisions made, and topics covered, along with a list of achievements and milestones reached since the last entry.
 
 ### ❗ Challenges
 - [Description of any challenges faced and how they were addressed or plan to be addressed]
