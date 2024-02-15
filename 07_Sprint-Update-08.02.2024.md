@@ -6,15 +6,8 @@
 - Anh Quy Daniel Nguyen
 - Samer Eladad
 
-### 🌟 Meeting Highlights
-- We should prepare a presentation for the next sprint update on 22.02.
-- On today's sprint update, each team presented their GitHub project management board, including their tasks and current position.
-- Feedback for our project: suggestion to do our documentations as Wiki on GitHub instead of readme files.
-- Next call: each team has 10 minutes (5 for presentation, 5 for Q&A).
-
-### ✅ Achievements
-- Well-structured tickets.
-- No negative feedback.
+### ✅ Meeting Highlights & Achievements
+- Prepared for the next sprint update presentation on 22.02. During today's sprint update, each team presented their GitHub project management board, detailing their tasks and current progress. Received feedback for our project, suggesting the use of GitHub Wiki for documentation instead of readme files. Next call will allow each team 10 minutes, split between a 5-minute presentation and a 5-minute Q&A session. Achievements include well-structured tickets and no negative feedback received.
 
 ### ❗ Challenges
 - A team member was missing.
