@@ -2,6 +2,8 @@
 
 ## 📌 Meeting Topic: Weekly Team Update and Planning
 
+## ✍️ Author: Samer Eladad
+
 ### 🙋 Attendance
 - Samer Eladad
 - Muhammad Uzair Rana
