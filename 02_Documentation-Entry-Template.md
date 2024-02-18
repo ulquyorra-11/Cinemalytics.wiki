@@ -8,6 +8,8 @@ This template is designed to maintain consistency across all documentation entri
 
 ## 📌 Meeting Topic: [Meeting Name/Reason/Topic]
 
+## ✍️ Author: [Name of the person who creates the entry]
+
 ### 🙋 Attendance
 - [List of team members present]
 
