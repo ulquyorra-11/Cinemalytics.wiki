@@ -2,6 +2,8 @@
 
 ## 📌 Meeting Topic: Hackathon (in Person)
 
+## ✍️ Author: Samer Eladad
+
 ### 🙋 Attendance
 - **Anh Quy Daniel Nguyen**
 - **Muhammad Uzair Rana**
