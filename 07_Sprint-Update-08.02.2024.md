@@ -2,6 +2,8 @@
 
 ## 📌 Meeting Topic: Sprint Update
 
+## ✍️ Author: Samer Eladad
+
 ### 🙋 Attendance
 - Anh Quy Daniel Nguyen
 - Samer Eladad
