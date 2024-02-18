@@ -1,6 +1,6 @@
 # Anh Quy Daniel Nguyen's Checkpoint Reflection
 
-Date: [YYYY-MM-DD]
+## 📅 Entry Date: [YYYY-MM-DD]
 
 ## 📌 Checkpoint Topic: [Specific Focus or Task]
 
