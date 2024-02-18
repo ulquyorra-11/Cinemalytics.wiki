@@ -1,6 +1,6 @@
 # Samer Eladad's Checkpoint Reflection
 
-Date: [YYYY-MM-DD]
+## 📅 Entry Date: [YYYY-MM-DD]
 
 ## 📌 Checkpoint Topic: [Specific Focus or Task]
 
@@ -21,7 +21,7 @@ Date: [YYYY-MM-DD]
 
 ---
 
-Date: 18.02.2024
+## 📅 Entry Date: 18.02.2024
 
 ## 📌 Checkpoint Topic: Checkpoint #1
 
