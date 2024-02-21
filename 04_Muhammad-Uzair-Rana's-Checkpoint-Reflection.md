@@ -29,14 +29,15 @@ Date: [2024-02-18]
 - Data sets have been analyzed and the potential problem of missing critical information was discussed and resolved.
 - Initiated the jupyter notebook for analysis with Python. 
 - Combined the Data sets and initial visualization was achieved which helped give further direction in the project.
+
 ### 🎯 Personal Achievements
 - [Highlight your achievements or key contributions since the last checkpoint.]
 
 ### ❗ Challenges Faced
-#### Personal challenges:
+#### -> Personal challenges:
 - The Internet kept disconnecting.
 - Had to travel 1.5 hours to meet with the group members.
-#### Project Challenges:
+#### -> Project Challenges:
 - All the 3 data sets were lacking Genre column which is critical in our application.
 
 ### 💡 Insights Gained
