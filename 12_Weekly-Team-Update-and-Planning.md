@@ -25,6 +25,6 @@
 - As a solution, we manipulated all the datasets in SQL to avoid using 2 platforms but as a suggestion, only one should be used for the whole process to keep the data uniform.
 
 ### 📝 Notes
-- Cleaned Data and combined datasets are available in [Cleaned Data sets](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder.
+- Cleaned Data and combined datasets are available in [Data -> Clean](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder.
 
 ---
