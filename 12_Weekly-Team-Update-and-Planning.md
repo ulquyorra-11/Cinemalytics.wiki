@@ -28,6 +28,6 @@
 - Cleaned and combined datasets are now available in [Data -> Clean](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder
 - Data separation, merging, and cleaning have been done in both Python and SQL for learning
 - The next step is visualization of the cleaned DataSets
-- The next group meeting date has been set to Thursday (29.02.2024) at 7:00 PM (19:00)
+- The next group meeting date has been set to **Thursday (29.02.2024) at 7:00 PM (19:00)**
 
 ---
