@@ -16,7 +16,7 @@
 - Renamed column listed_in to genre
 - Renamed 'duration' to 'duration_min' and 'duration_seasons'
 - Replaced empty values with NULL
-- Ceated Cleaned dataset files for further use
+- Created Cleaned dataset files for further use
 - Created and assigned new tickets for next tasks
 
 
@@ -25,6 +25,9 @@
 - As a solution, we manipulated all the datasets in SQL to avoid using 2 platforms but as a suggestion, only one should be used for the whole process to keep the data uniform.
 
 ### 📝 Notes
-- Cleaned Data and combined datasets are available in [Data -> Clean](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder.
+- Cleaned Data and combined datasets are available in [Data -> Clean](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder
+- Data separation, merging, and cleaning have been done in both Python and SQL for learning
+- The next step is visualization of the cleaned DataSets
+- The next group meeting date has been set to Thursday (29.02.2024) at 7:00 PM (19:00)
 
 ---
