@@ -1,6 +1,6 @@
 ## 📅 Entry Date: 2024-02-25
 
-## 📌 Meeting Topic: Working on Data Sets and Visualization
+## 📌 Meeting Topic: Working on Data Sets (Separation, merging and Cleaning)
 
 ## ✍️ Author: Uzair
 
