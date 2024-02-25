@@ -25,7 +25,7 @@
 - As a solution, we manipulated all the datasets in SQL to avoid using 2 platforms but as a suggestion, only one should be used for the whole process to keep the data uniform.
 
 ### 📝 Notes
-- Cleaned Data and combined datasets are available in [Data -> Clean](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder
+- Cleaned and combined datasets are now available in [Data -> Clean](https://github.com/ulquyorra-11/OTT_SUGGESTER/tree/main/data/clean) folder
 - Data separation, merging, and cleaning have been done in both Python and SQL for learning
 - The next step is visualization of the cleaned DataSets
 - The next group meeting date has been set to Thursday (29.02.2024) at 7:00 PM (19:00)
