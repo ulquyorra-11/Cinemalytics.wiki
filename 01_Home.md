@@ -1,3 +1,5 @@
+![Cinemalytics Logo](https://github.com/ulquyorra-11/Cinemalytics/blob/main/images/logo_banner.jpg)
+
 # Welcome to the Cinemalytics Project Wiki!
 
 ## 🌟 Project Overview
