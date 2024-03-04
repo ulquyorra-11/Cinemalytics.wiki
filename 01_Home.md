@@ -1,8 +1,8 @@
-# Welcome to the Streaming Service Selector Project Wiki!
+# Welcome to the Cinemalytics Project Wiki!
 
 ## 🌟 Project Overview
 
-The Streaming Service Selector is a cutting-edge data science project aimed at analyzing the popularity and success rates of various genres of shows and movies across leading streaming platforms: Netflix, Prime Video, and Disney+. Through comprehensive analysis of viewer preferences, trends, and performance metrics, our goal is to furnish content creators with actionable insights, helping them make informed decisions about which streaming service is the most strategic choice for releasing their new content. By leveraging data-driven evidence, we seek to identify where content across different genres is likely to achieve the highest levels of engagement and viewership success.
+Cinemalytics is a cutting-edge data science project aimed at analyzing the popularity and success rates of various genres of shows and movies across leading streaming platforms: Netflix, Prime Video, and Disney+. Through comprehensive analysis of viewer preferences, trends, and performance metrics, our goal is to furnish content creators with actionable insights, helping them make informed decisions about which streaming service is the most strategic choice for releasing their new content. By leveraging data-driven evidence, we seek to identify where content across different genres is likely to achieve the highest levels of engagement and viewership success.
 
 ## 👥 Project Team
 
