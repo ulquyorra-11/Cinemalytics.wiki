@@ -1,1 +1,1 @@
-Welcome to the OTT_SUGGESTER wiki!
+Welcome to the Cinemalytics wiki!
