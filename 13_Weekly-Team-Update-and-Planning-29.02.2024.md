@@ -8,7 +8,7 @@
 
 ## ✅ Meeting Highlights & Achievements
 * Reviewing tickets
-* Discussions have been held tp 
+* Discussions have been held 
 * Working / brainstorming on viusualisation ideas
 * Adjusting / reevaluate KPIs
 * next in person code session has been decided
