@@ -2,9 +2,9 @@
 # 📌 Meeting Topic: Weekly Team Update and Planning
 # ✍️ Author: Anh Quy Daniel Nguyen
 ## 🙋 Attendance
-Anh Quy Daniel Nguyen
-Samer Eladad
-Muhammed Uzair Rana
+* Anh Quy Daniel Nguyen
+* Samer Eladad
+* Muhammed Uzair Rana
 
 ## ✅ Meeting Highlights & Achievements
 * Reviewing tickets
