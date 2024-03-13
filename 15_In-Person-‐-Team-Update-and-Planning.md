@@ -1,11 +1,13 @@
 ## 📅 Entry Date: 2024-03-10
 
-## 📌 Meeting Topic: [Refining Plots + Model and GUI integration]
+## 📌 Meeting Topic: Refining Plots + Model and GUI integration
 
 ## ✍️ Author: Muhammad Uzair Rana
 
 ### 🙋 Attendance
-- [List of team members present]
+- Samer Eladad
+- Muhammed Uzair Rana
+- Anh Quy Daniel Nguyen
 
 ### ✅ Highlights & Achievements
 - Key points discussed, decisions made, and topics covered, along with a list of achievements and milestones reached since the last entry.
