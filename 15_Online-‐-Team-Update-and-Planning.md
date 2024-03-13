@@ -4,9 +4,9 @@
 
 ## ✍️ Author: Muhammad Uzair Rana
 ### 🙋 Attendance
-- Samer
-- Quy
-- Uzair
+- Samer Eladad
+- Muhammed Uzair Rana
+- Anh Quy Daniel Nguyen
 
 ### ✅ Highlights & Achievements
 - Key points discussed, decisions made, and topics covered, along with a list of achievements and milestones reached since the last entry.
