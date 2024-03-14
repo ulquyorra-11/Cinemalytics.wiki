@@ -18,6 +18,7 @@
 ### ❗ Challenges
 - Find a way to train the model on 4 parameters and only provide 3 parameters as input from the user for prediction while utilizing the 4th parameter for the prediction. 
 - Difficulty in deciding which plots to showcase to the customer to deliver effective information while keeping it simple.
+- Roadmap identification for the presentation.
 
 ### 📝 Notes
 - Next in-person meeting decided on Sunday 17.03.2024
