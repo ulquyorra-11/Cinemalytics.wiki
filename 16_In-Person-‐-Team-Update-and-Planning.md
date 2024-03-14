@@ -14,10 +14,11 @@
 - Finalized the plot types that best help visualize relationships between the data columns.
 - Successfully created appropriate visualizations for the data.
 - Implemented and trained the ML model on the data set according to the requirements.
-- Integrated the trained ML model in the GUI.
+- The trained ML model was integrated into the GUI.
 
 ### ❗ Challenges
-- [Description of any challenges faced and how they were addressed or plan to be addressed]
+- Difficulty deciding which visualization best represents the relevant data relationship to fulfill our targets.
+- Integrating the ML model in the GUI was quite difficult as the original GUI code was creating issues with variable creation and removal using Tkinter library.
 
 ### 📝 Notes
-- [Any additional notes, reflections, or observations. This could include insights for future meetings, ideas for overcoming challenges, or other relevant information.]
+- None
