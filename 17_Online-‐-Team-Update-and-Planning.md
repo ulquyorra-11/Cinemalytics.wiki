@@ -1,6 +1,6 @@
 ## 📅 Entry Date: 2024-03-13
 
-## 📌 Meeting Topic: Online - 
+## 📌 Meeting Topic: Plot review and presentation discussion
 
 ## ✍️ Author: Muhammad Uzair Rana
 ### 🙋 Attendance
@@ -9,10 +9,15 @@
 - Anh Quy Daniel Nguyen
 
 ### ✅ Highlights & Achievements
-- Key points discussed, decisions made, and topics covered, along with a list of achievements and milestones reached since the last entry.
+- Discussed and finalized some of the plots
+- Finalized the contents of the presentation for the customer
+- Discussed the implementation of the first ML model
+- Identified shortcomings and potential improvements in the ML model
+- Discussed minor adjustments in the GUI
 
 ### ❗ Challenges
-- [Description of any challenges faced and how they were addressed or plan to be addressed]
+- Find a way to train the model on 4 parameters and only provide 3 parameters as input from the user for prediction while utilizing the 4th parameter for the prediction. 
+- Difficulty in deciding which plots to showcase to the customer to deliver effective information while keeping it simple.
 
 ### 📝 Notes
-- [Any additional notes, reflections, or observations. This could include insights for future meetings, ideas for overcoming challenges, or other relevant information.]
+- Next in-person meeting decided on Sunday 17.03.2024
