@@ -1,4 +1,4 @@
-## 📅 Entry Date: 22.02.2024
+## 📅 Entry Date: 03.03.2024
 ## 📌 Meeting Topic: Weekly Team Update and Planning
 ## ✍️ Author: Anh Quy Daniel Nguyen
 ## 🙋 Attendance
