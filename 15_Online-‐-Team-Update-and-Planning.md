@@ -1,6 +1,6 @@
 ## 📅 Entry Date: 2024-03-07
 
-## 📌 Meeting Topic: Online - 
+## 📌 Meeting Topic: Visualization improvement + presentation discussion
 
 ## ✍️ Author: Muhammad Uzair Rana
 ### 🙋 Attendance
@@ -10,9 +10,11 @@
 
 ### ✅ Highlights & Achievements
 - Identified a list of useful Visualizations
+- Finalized which plots to include in the presentation
+- Finalized the structure of the presentation
 
 ### ❗ Challenges
-- [Description of any challenges faced and how they were addressed or plan to be addressed]
+- Out of several plots that were created during the visualization part, it was difficult and confusing which plots are really useful and should be added to the presentation.
 
 ### 📝 Notes
-- [Any additional notes, reflections, or observations. This could include insights for future meetings, ideas for overcoming challenges, or other relevant information.]
+- None
