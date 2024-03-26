@@ -14,7 +14,7 @@
 - Finalized the structure of the presentation
 
 ### ❗ Challenges
-- Out of several plots that were created during the visualization part, it was difficult and confusing which plots are really useful and should be added to the presentation.
+- Out of several plots created during the visualization part, it was difficult to identify which plots were useful in better explaining the data and should be added to the presentation.
 
 ### 📝 Notes
 - None
